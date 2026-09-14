@@ -45,4 +45,4 @@ Detailed algorithms, loss weights, ablation training configurations and extended
 
 All source-attributed claims refer to [Jumper et al. (2021)](AlphaFold-Protein-Structure-2021), [DOI](https://doi.org/10.1038/s41586-021-03819-2). Locators identify sections in the supplied PDF.
 
-See also: [Highly accurate protein structure prediction with AlphaFold (2021)](AlphaFold-Protein-Structure-2021), [AlphaFold architecture](AlphaFold-Architecture), [AlphaFold training and data](AlphaFold-Training-and-Data), [AlphaFold evaluation and confidence](AlphaFold-Evaluation-and-Confidence), [Index](index_codex-llm-wiki-test).
+See also: [Highly accurate protein structure prediction with AlphaFold (2021)](AlphaFold-Protein-Structure-2021), [AlphaFold architecture](AlphaFold-Architecture), [AlphaFold training and data](AlphaFold-Training-and-Data), [AlphaFold evaluation and confidence](AlphaFold-Evaluation-and-Confidence), [Chignolin AlphaFold prediction](Chignolin-AlphaFold-Prediction), [Index](index_codex-llm-wiki-test).

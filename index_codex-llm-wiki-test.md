@@ -23,3 +23,4 @@ Catalog of all wiki pages, organized by category.
 - [AlphaFold training and data](AlphaFold-Training-and-Data) - Data provenance, self-distillation and training configuration
 - [AlphaFold evaluation and confidence](AlphaFold-Evaluation-and-Confidence) - Scoped accuracy results, metrics and confidence calibration
 - [AlphaFold limitations and inference](AlphaFold-Limitations-and-Inference) - MSA depth, cross-chain context, runtime and memory
+- [Chignolin AlphaFold prediction](Chignolin-AlphaFold-Prediction) - Single-sequence AlphaFold2 experiment and confidence outputs

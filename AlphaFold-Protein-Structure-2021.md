@@ -41,4 +41,4 @@ Article p. 588, Discussion. This frames the learned target and qualifies interpr
 
 The paper links model code, weights and inference scripts at [the original AlphaFold repository](https://github.com/deepmind/alphafold). It is open access under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Repository availability and software behavior were not independently rechecked; this ingest records the supplied 2021 source, not later AlphaFold releases.
 
-See also: [AlphaFold architecture](AlphaFold-Architecture), [AlphaFold training and data](AlphaFold-Training-and-Data), [AlphaFold evaluation and confidence](AlphaFold-Evaluation-and-Confidence), [AlphaFold limitations and inference](AlphaFold-Limitations-and-Inference), [Index](index_codex-llm-wiki-test).
+See also: [AlphaFold architecture](AlphaFold-Architecture), [AlphaFold training and data](AlphaFold-Training-and-Data), [AlphaFold evaluation and confidence](AlphaFold-Evaluation-and-Confidence), [AlphaFold limitations and inference](AlphaFold-Limitations-and-Inference), [Chignolin AlphaFold prediction](Chignolin-AlphaFold-Prediction), [Index](index_codex-llm-wiki-test).
