@@ -14,12 +14,13 @@ Welcome to the project wiki. This is an LLM-maintained knowledge base that grows
 
 ## Categories
 
-<!-- As top-level categories emerge in index_codex-llm-wiki-test.md, mirror their
-     headers here with 1-3 representative links per category. This is a
-     curated human-facing nav surface, not a comprehensive catalog —
-     leave that to the Index. -->
+### Source summaries
+- [AlphaFold protein structure paper (2021)](AlphaFold-Protein-Structure-2021) - First scientific source and evidence map
 
-*No categories yet. Add them here as the wiki grows.*
+### Protein structure prediction
+- [Architecture](AlphaFold-Architecture)
+- [Evaluation and confidence](AlphaFold-Evaluation-and-Confidence)
+- [Limitations and inference](AlphaFold-Limitations-and-Inference)
 
 ## Getting Started
 
